@@ -1,0 +1,61 @@
+{
+  "title": "The Giant Sponge",
+  "idea": "A woman washes a yellow school bus with a giant sponge and ends up more soaked than the bus.",
+  "aspect": "9:16",
+  "look": "Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain.",
+  "colors": { "back": "#1f7fd1", "ground": "#0e3f73", "subject": "#ffc400" },
+  "keep": {
+    "washer": "a woman in her late twenties with a dark ponytail, denim overalls and red rubber boots",
+    "bus": "a long yellow school bus with a flat nose, parked on wet asphalt"
+  },
+  "shots": [
+    {
+      "action": "She slams a sponge the size of a pillow straight onto the lens.",
+      "size": "close-up", "angle": "eye level", "move": "still camera", "subject": "person", "pose": "reaching", "seconds": 2,
+      "uses": ["washer"],
+      "prompt": "Close-up, eye level, still camera. We look out through a sheet of glass at a woman in her late twenties with a dark ponytail, denim overalls and red rubber boots. She grins, swings a pillow-sized orange sponge and slams it flat against the glass. White foam bursts outward and slides down until it covers the frame. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    },
+    {
+      "action": "The whole bus appears, buried in foam, with her tiny beside it.",
+      "size": "wide", "angle": "eye level", "move": "slow pull back", "subject": "person", "with": "bus", "seconds": 3,
+      "uses": ["washer", "bus"],
+      "prompt": "Wide shot, eye level, slow pull back. A long yellow school bus with a flat nose, parked on wet asphalt, is buried in white foam up to its windows. Beside the front wheel stands a woman in her late twenties with a dark ponytail, denim overalls and red rubber boots, tiny against the bus, lifting a pillow-sized orange sponge onto her shoulder. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    },
+    {
+      "action": "On tiptoe, she scrubs a window she can barely reach.",
+      "size": "medium", "angle": "low angle", "move": "slow slide to the right", "subject": "person", "with": "bus", "pose": "reaching", "seconds": 3,
+      "uses": ["washer", "bus"],
+      "prompt": "Medium shot, low angle, slow slide to the right. A woman in her late twenties with a dark ponytail, denim overalls and red rubber boots stretches up on tiptoe and scrubs a high window in big circles with a pillow-sized orange sponge. Suds run down her arm. Behind her rises a long yellow school bus with a flat nose, parked on wet asphalt. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    },
+    {
+      "action": "The sponge is wrung out and foam pours into a full bucket.",
+      "size": "extreme close-up", "angle": "high angle", "move": "still camera", "subject": "hand holding", "seconds": 2,
+      "uses": [],
+      "prompt": "Extreme close-up, high angle, still camera. Two wet hands twist a thick orange sponge above a blue metal bucket. Heavy white foam squeezes out between the fingers, drops in slow clumps and makes the bucket overflow. Tiny bubbles catch the light and pop. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    },
+    {
+      "action": "From above, she pushes a wave of foam off the roof with a broom.",
+      "size": "wide", "angle": "overhead", "move": "slow drift forward", "subject": "person", "pose": "reaching", "seconds": 3,
+      "uses": ["washer"],
+      "prompt": "Wide shot, overhead, slow drift forward. Seen from straight above, a woman in her late twenties with a dark ponytail, denim overalls and red rubber boots walks along the flat yellow roof of a school bus and pushes a thick wave of white foam ahead of her with a wide broom. The foam tips over the edge and leaves clean, shining paint behind. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    },
+    {
+      "action": "The hose kicks out of her hands and goes wild.",
+      "size": "medium close-up", "angle": "low angle", "move": "handheld, shaking with the hose", "subject": "person", "pose": "leaning", "seconds": 2,
+      "uses": ["washer"],
+      "prompt": "Medium close-up, low angle, handheld and shaking. A woman in her late twenties with a dark ponytail, denim overalls and red rubber boots grips a green garden hose as it bucks with pressure. It jerks free of her hands and whips across the frame, throwing a bright arc of water. Her eyes go wide and she ducks. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    },
+    {
+      "action": "The water comes down on her, and she opens her arms and gives up.",
+      "size": "wide", "angle": "high angle", "move": "slow push in", "subject": "person", "pose": "arms up", "seconds": 3,
+      "uses": ["washer", "bus"],
+      "prompt": "Wide shot, high angle, slow push in. A heavy curtain of water falls on a woman in her late twenties with a dark ponytail, denim overalls and red rubber boots. She stops running, opens her arms and tips her face up, laughing. Next to her, a long yellow school bus with a flat nose, parked on wet asphalt, shines without a trace of foam. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    },
+    {
+      "action": "Dripping, with foam on her head, she hugs the spotless nose of the bus.",
+      "size": "medium", "angle": "eye level", "move": "still camera", "subject": "person", "with": "bus", "pose": "leaning", "seconds": 4,
+      "uses": ["washer", "bus"],
+      "prompt": "Medium shot, eye level, still camera. A woman in her late twenties with a dark ponytail, denim overalls and red rubber boots, soaked through and with a cap of white foam on her head, spreads her arms and hugs the front of a long yellow school bus with a flat nose, parked on wet asphalt. She presses her cheek to the shining paint and closes her eyes while water drips from her sleeves. Bright noon sun, crisp shadows, saturated yellow against clear blue sky, sparkling water, natural film grain."
+    }
+  ]
+}
